@@ -1,0 +1,4 @@
+Raspberry Pi IP Address: 172.20.10.2
+Laptop IP Address: 172.20.10.11:0 (export DISPLAY=172.20.10.11:0)
+
+Ssh: gotus@172.20.10.2 (while connect to gota000 hotspot)
